@@ -12,7 +12,7 @@
 
 - Optionally, you can specify the user from which you want the tweets.
 
-# example
+# EXAMPLE
  
 python3 code_feels.py hashtag=python user=onlytestinghere json=test.json
 
