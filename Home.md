@@ -8,7 +8,7 @@ A simple tool written in Python with which you can analyze the general view the 
 
 You choose the hashtag you want to search, and code-feels shows you the latest tweets containing that hashtag from all over the world.
 
-**DOES IT HAVE LIMITATIONS?**
+
 
 
 
