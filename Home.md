@@ -2,7 +2,7 @@
 
 ## **WHAT IS CODE-FEELS?**
 
-A simple tool written in Python with which you can analyze the general view the community has on various topics, in our case programming languages.
+An open-source tool written in Python with which you can analyze the general view the community has on various topics, in our case programming languages.
 
 ## **HOW DOES IT WORK?**
 
