@@ -2,7 +2,7 @@
 
 ## hashtag
 
-- When you run the tool, you must write the hashtag you want to find.
+- When you run the tool, you can specify the hashtag you want to find.
 
 ## output file
 
@@ -11,6 +11,10 @@
 ## user
 
 - Optionally, you can specify the user from which you want the tweets.
+
+## term
+
+- Search for a keyword.
 
 # EXAMPLE
  
